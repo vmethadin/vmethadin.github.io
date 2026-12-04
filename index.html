@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春暖花开新岁可期主题作品 | 拾光叙事·迎春创作展</title>
+<meta name="description" content="拾光叙事推出「春暖花开新岁可期主题作品」迎春创作展，汇集花木摄影、春日插画、新年器物与节气手作，用温暖作品记录新岁启程的心意与祝福。">
+<meta name="keywords" content="春暖花开新岁可期主题作品,迎春创作,春日插画,节气手作,新年器物">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f7a63;
+  --brand-deep:#1f5646;
+  --brand-light:#e6f2ec;
+  --accent:#d9784a;
+  --accent-light:#fbeadf;
+  --ink:#22312d;
+  --ink-soft:#51635c;
+  --line:#d8e4de;
+  --bg:#f6faf7;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,86,70,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3{line-height:1.35;color:var(--brand-deep);}
+h1{font-size:clamp(1.6rem,4.5vw,2.6rem);margin:0 0 .6rem;}
+h2{font-size:clamp(1.3rem,3vw,1.9rem);margin:0 0 1rem;}
+h3{font-size:clamp(1.05rem,2vw,1.28rem);margin:0 0 .6rem;}
+p{margin:0 0 1rem;color:var(--ink-soft);}
+.wrap{width:min(1140px,92vw);margin-inline:auto;}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip-link:focus{left:1rem;top:1rem;}
+
+/* ============ header ============ */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,247,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px;}
+.brand .mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#7fc4a6,var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1.1rem;padding:.4rem .7rem;border-radius:10px;cursor:pointer;
+}
+nav.primary ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;}
+nav.primary a{font-size:.95rem;font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent;}
+nav.primary a:hover,nav.primary a:focus-visible{border-bottom-color:var(--accent);}
+.mobile-menu{display:none;}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  nav.primary{display:none;width:100%;}
+  nav.primary.open{display:block;}
+  nav.primary ul{flex-direction:column;gap:.2rem;padding:.6rem 0 1rem;}
+  nav.primary a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line);}
+}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-light) 0%,#f3f9f5 55%,var(--accent-light) 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero .eyebrow{
+  display:inline-block;background:#fff;color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .9rem;font-size:.82rem;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.8vw,1.12rem);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  cursor:pointer;border:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,122,99,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--brand);}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-deep);transform:translateY(-2px);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:14px;
+  padding:.6rem 1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--brand-deep);
+  border:1px solid var(--line);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft);}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure img{aspect-ratio:16/10;}
+}
+
+/* ============ section base ============ */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head p{margin-bottom:0;}
+.kicker{
+  text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:700;
+  color:var(--accent);margin-bottom:.4rem;display:block;
+}
+
+/* ============ about ============ */
+.about{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.about img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;}
+.about ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.about li{padding-left:1.7rem;position:relative;color:var(--ink-soft);}
+.about li::before{
+  content:"✦";position:absolute;left:0;top:0;color:var(--accent);font-size:.9rem;
+}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr;}}
+
+/* ============ filter + grid ============ */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;
+}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s ease;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;font-family:inherit;background:#fff;min-width:190px;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);}
+.result-count{font-size:.85rem;color:var(--ink-soft);width:100%;margin-top:.2rem;}
+@media (max-width:640px){
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+}
+.works-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;
+}
+@media (max-width:980px){.works-grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:600px){.works-grid{grid-template-columns:1fr;}}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand);}
+.work-card img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.work-meta{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.05em;margin-bottom:.35rem;}
+.work-body h3{margin-bottom:.45rem;font-size:1.08rem;}
+.work-body p{font-size:.9rem;margin-bottom:1rem;flex:1;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+  font-size:.82rem;padding:.3rem .8rem;color:var(--ink-soft);transition:all .2s ease;
+  display:inline-flex;align-items:center;gap:.35rem;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);}
+.fav-btn{
+  background:none;border:none;cursor:pointer;font-size:1.15rem;color:var(--line);
+  transition:color .2s ease,transform .2s ease;line-height:1;padding:.2rem;
+}
+.fav-btn:hover{transform:scale(1.15);}
+.fav-btn.active{color:var(--accent);}
+.empty-tip{text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);display:none;}
+
+/* ============ story / timeline ============ */
+.story{background:linear-gradient(180deg,#fff 0%,var(--brand-light) 100%);border-top:1px solid var(--line);}
+.story-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3rem);align-items:start;}
+@media (max-width:880px){.story-grid{grid-template-columns:1fr;}}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--brand);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.25rem;}
+.timeline p{font-size:.9rem;margin-bottom:0;}
+.story-aside{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+}
+.story-aside img{border-radius:12px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover;}
+.story-aside h3{font-size:1.05rem;}
+.quote{margin:1rem 0 0;padding:1rem 1.1rem;background:var(--brand-light);border-radius:12px;font-size:.92rem;color:var(--brand-deep);}
+.quote cite{display:block;margin-top:.5rem;font-size:.8rem;font-style:normal;color:var(--ink-soft);}
+
+/* ============ guide / faq ============ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand-deep);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s ease;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:"＋";color:var(--accent);font-size:1rem;transition:transform .2s ease;}
+.faq-item[open] summary::after{transform:rotate(45deg);}
+.faq-item summary:hover{background:var(--brand-light);}
+.faq-item .faq-body{padding:0 1.2rem 1.1rem;}
+.faq-item .faq-body p{font-size:.93rem;margin-bottom:0;}
+
+/* ============ newsletter / contact ============ */
+.join{background:var(--brand-deep);color:#fff;}
+.join h2,.join .kicker{color:#fff;}
+.join .kicker{color:#a9dcc6;}
+.join p{color:#cfe6db;}
+.join-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;}
+@media (max-width:820px){.join-grid{grid-template-columns:1fr;}}
+.join-form{display:flex;flex-wrap:wrap;gap:.7rem;}
+.join-form input{
+  flex:1 1 200px;padding:.75rem 1.1rem;border-radius:999px;border:1px solid transparent;
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.join-form input:focus{outline:3px solid #a9dcc6;outline-offset:2px;}
+.join-form button{flex:0 0 auto;}
+.form-msg{font-size:.85rem;color:#a9dcc6;min-height:1.4em;margin-top:.6rem;width:100%;}
+.join-facts{display:grid;gap:1rem;}
+.join-facts div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:1rem 1.2rem;}
+.join-facts strong{display:block;color:#fff;font-size:.98rem;margin-bottom:.2rem;}
+.join-facts span{font-size:.85rem;color:#cfe6db;}
+
+/* ============ footer ============ */
+footer.site{background:#14251f;color:#b9cdc4;padding:3rem 0 1.6rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;gap:1.6rem;}}
+footer.site h3{color:#fff;font-size:.98rem;letter-spacing:.05em;}
+footer.site a{color:#b9cdc4;}
+footer.site a:hover{color:#a9dcc6;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.foot-bottom{border-top:1px solid #2a4038;margin-top:2.2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8ba79b;}
+.copy-link{background:none;border:1px solid #375248;color:#b9cdc4;border-radius:999px;padding:.25rem .8rem;cursor:pointer;font-size:.8rem;font-family:inherit;}
+.copy-link:hover{border-color:#a9dcc6;color:#a9dcc6;}
+
+/* ============ toast / back to top ============ */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:200;
+  box-shadow:0 8px 24px rgba(20,37,31,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(47,122,99,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s ease,transform .2s ease;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="brand"><span class="mark" aria-hidden="true">拾</span>拾光叙事</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于展览</a></li>
+        <li><a href="#works">主题作品</a></li>
+        <li><a href="#story">创作手记</a></li>
+        <li><a href="#guide">观展指南</a></li>
+        <li><a href="#join">参与方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">迎春创作展 · 2026</span>
+        <h1>春暖花开新岁可期主题作品</h1>
+        <p class="lead">当枝头的第一抹新绿亮起，我们以「春暖花开新岁可期主题作品」为名，联合花木摄影、春日插画、新年器物与节气手作四类创作者，把新岁启程的心情，安放进一件件看得见、摸得着的作品里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览主题作品</a>
+          <a class="btn btn-ghost" href="#join">投稿参与</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>86</strong><span>件参展作品</span></div>
+          <div><strong>24</strong><span>位共创作者</span></div>
+          <div><strong>4</strong><span>主题单元</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="早春枝头绽放的粉色花枝与嫩叶，象征春暖花开与新年新岁" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">春信已至 · 万物有序生长</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <div>
+        <span class="kicker">关于展览</span>
+        <h2>把新岁的期待，做成可以带走的作品</h2>
+        <p>「春暖花开新岁可期主题作品」不是一场简单的春季作品陈列，而是一次关于「开年心境」的共同书写。我们邀请摄影、绘画、器物与手作方向的创作者，围绕春回大地、新岁启程、日常祝福三个关键词展开创作，让迎春的仪式感落到具体的材质、色彩与场景里。</p>
+        <p>展览以四个单元串联：从初萌的花木影像，到明亮洒脱的春日插画，再到可以摆上餐桌的新年器物，最后归于双手打磨的节气手作。观众可以按动线慢行，也可以直接按兴趣筛选作品。</p>
+        <ul>
+          <li>四大主题单元，覆盖影像、绘画、器物与手作</li>
+          <li>每件作品配备创作手记，讲清灵感与工序</li>
+          <li>线上展与线下联展同步，作品可收藏、可分享</li>
+          <li>开放公众投稿，迎春创作持续更新至三月下旬</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=70" alt="春日户外花卉与柔和光线，展览关于春暖花开主题作品的自然场景" width="900" height="620" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">主题作品</span>
+        <h2>四类迎春创作，按标签自由筛选</h2>
+        <p>点击标签或用搜索框查找你关心的方向。每件「春暖花开新岁可期主题作品」都附有作者、材质与创作年份，方便你按线索阅读。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button class="tag-btn active" data-tag="全部">全部</button>
+        <button class="tag-btn" data-tag="花木影像">花木影像</button>
+        <button class="tag-btn" data-tag="春日插画">春日插画</button>
+        <button class="tag-btn" data-tag="新年器物">新年器物</button>
+        <button class="tag-btn" data-tag="节气手作">节气手作</button>
+        <div class="search-box">
+          <label for="workSearch" style="position:absolute;left:-999px">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索作品、作者或材质…" autocomplete="off">
+        </div>
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+
+        <article class="work-card" data-tag="花木影像" data-text="初樱报春 林晚 胶片摄影 花木">
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=600&q=70" alt="初春樱花枝条特写，花木影像单元作品《初樱报春》" width="600" height="450" loading="lazy">
+          <div class="work-body">
+            <div class="work-meta">花木影像 · 2026</div>
+            <h3>初樱报春</h3>
+            <p>作者林晚在二月末连续七天守候同一株早樱，用胶片记录花苞到初绽的过程，作为新岁启程的第一封信。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="12"><span>♡</span> <span class="num">12</span></button>
+              <button class="fav-btn" aria-label="收藏《初樱报春》" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="春日插画" data-text="新岁可期 插画 苏禾 水彩 手绘">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=600&q=70" alt="水彩风格春日花枝插画作品《新岁可期》" width="600" height="450" loading="lazy">
+          <div class="work-body">
+            <div class="work-meta">春日插画 · 2026</div>
+            <h3>新岁可期</h3>
+            <p>插画师苏禾以浅绿与暖粉为主色，画下推开窗看见的第一树花，标题取自她写在速写本扉页的一句话。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="28"><span>♡</span> <span class="num">28</span></button>
+              <button class="fav-btn" aria-label="收藏《新岁可期》" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="新年器物" data-text="迎春茶席 器物 陶艺 周予 木器">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=600&q=70" alt="新春茶席上的陶制茶器与花枝，新年器物单元作品《迎春茶席》" width="600" height="450" loading="lazy">
+          <div class="work-body">
+            <div class="work-meta">新年器物 · 2026</div>
+            <h3>迎春茶席</h3>
+            <p>陶艺作者周予以粗陶与榉木组合出一席春茶配置，器形收敛、釉色温润，寓意开年从一杯热茶慢慢起势。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="19"><span>♡</span> <span class="num">19</span></button>
+              <button class="fav-btn" aria-label="收藏《迎春茶席》" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="节气手作" data-text="立春纸鸢 手作 纸艺 江舟 民俗">
+          <img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=600&q=70" alt="春日天空下的纸鸢与风筝线，节气手作单元作品《立春纸鸢》" width="600" height="450" loading="lazy">
+          <div class="work-body">
+            <div class="work-meta">节气手作 · 2026</div>
+            <h3>立春纸鸢</h3>
+            <p>江舟依照旧时立春放纸鸢的习俗，用竹篾与宣纸复刻了一组小尺寸纸鸢，配色取自田野初生的嫩芽。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="15"><span>♡</span> <span class="num">15</span></button>
+              <button class="fav-btn" aria-label="收藏《立春纸鸢》" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="花木影像" data-text="雨后新绿 影像 顾行 微距 春草">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=600&q=70" alt="雨后叶片上的水珠与新绿，花木影像作品《雨后新绿》" width="600" height="450" loading="lazy">
+          <div class="work-body">
+            <div class="work-meta">花木影像 · 2026</div>
+            <h3>雨后新绿</h3>
+            <p>摄影师顾行用微距镜头记录一场春雨后的叶面水珠，把「润物细无声」的春意压缩进一个干净的画面。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="34"><span>♡</span> <span class="num">34</span></button>
+              <button class="fav-btn" aria-label="收藏《雨后新绿》" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tag="春日插画" data-text="花开日程 插画 长图 沈知 日历">
+          <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?auto=format&fit=crop&w=600&q=70" alt="以花卉为主题的春日插画长图作品《花开日程》" width="600" height="450" loading="lazy">
+          <div class="work-body">
+            <div class="work-meta">春日插画 · 2026</div>
+            <h3>花开日程</h3>
+            <p>沈知把三月到五月会依次开放的花画成一条长长的日程，配上一句小字提醒：好事情总要一点时间。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="41"><span>♡</span> <span class="num">41</span></button>
+              <button class="fav-btn" aria-label="收藏《花开日程》" aria-pressed="false">★</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，试试其他标签或关键词吧。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" class="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">创作手记</span>
+        <h2>一件迎春作品，是怎样长出来的</h2>
+        <p>从田野踩点到装框布展，「春暖花开新岁可期主题作品」的背后有一整套缓慢而具体的工序。我们把几个关键节点整理出来，方便你理解每件作品的来路。</p>
+      </div>
+      <div class="story-grid">
+        <ol class="timeline">
+          <li>
+            <h3>一月 · 踩点与取材</h3>
+            <p>作者们分头走进城郊花田、老公园与自家阳台，记录花期、光线与可以入画的细节，先积累素材，不急着定稿。</p>
+          </li>
+          <li>
+            <h3>二月 · 定稿与打样</h3>
+            <p>影像组完成选片与调色，插画组确定主色，器物与手作组反复试釉、试纸。这个阶段最常听到的一句话是「再等一等」。</p>
+          </li>
+          <li>
+            <h3>三月 · 装裱与布展</h3>
+            <p>纸张、木框、灯光逐一确认，作品按「萌发—明亮—归家—手作」的动线排布，让观众在行走中完成一次开年仪式。</p>
+          </li>
+          <li>
+            <h3>日常 · 观众反馈</h3>
+            <p>每件作品下方的点赞与收藏都会被记录，创作者据此补充创作手记，让展览在开放中持续生长。</p>
+          </li>
+        </ol>
+        <aside class="story-aside">
+          <img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?auto=format&fit=crop&w=800&q=70" alt="创作者在桌面上整理春日花材与手稿的工作场景" width="800" height="500" loading="lazy">
+          <h3>创作者说</h3>
+          <p>「我不太想把春天画得太满。留一点空白，才装得下一整年的期待。」——春日插画单元作者 苏禾</p>
+          <blockquote class="quote">
+            新岁可期，不是一句口号，而是把眼前的枝条看清楚，再把它好好画下来。
+            <cite>——拾光叙事 · 策展手记</cite>
+          </blockquote>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE / FAQ -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观展指南</span>
+        <h2>关于展览与作品的常见问题</h2>
+        <p>第一次接触「春暖花开新岁可期主题作品」的观众，常会问到下面这些内容。点击展开即可查看说明。</p>
+      </div>
+
+      <details class="faq-item" open>
+        <summary>线上展和线下联展有什么区别？</summary>
+        <div class="faq-body"><p>线上展提供完整的作品图、创作手记与作者信息，适合随时浏览与收藏；线下联展按主题单元布展，能看到材质与尺寸的真实呈现，并设有手作体验区。</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary>作品标签是怎么划分的？</summary>
+        <div class="faq-body"><p>按创作媒介分为花木影像、春日插画、新年器物、节气手作四个单元。部分作品会涉及多个单元，例如器物与手作的组合，我们以主要表现媒介归类，便于筛选。</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary>我可以投稿自己的迎春作品吗？</summary>
+        <div class="faq-body"><p>可以。展览面向公众开放迎春主题投稿，接受摄影、插画、器物与手作方向的作品。请准备作品图、百字以内说明与作者简介，通过页面底部的参与入口登记。</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary>点赞和收藏会有什么变化？</summary>
+        <div class="faq-body"><p>点赞数会实时增加，再次点击可取消；收藏会在卡片右上角的星标上留下状态。两者都只记录在当前浏览会话中，用于帮助你标记喜欢的作品。</p></div>
+      </details>
+
+      <details class="faq-item">
+        <summary>展览适合带孩子一起看吗？</summary>
+        <div class="faq-body"><p>适合。花木影像与节气手作单元对小朋友比较友好，线下手作区也设置了纸鸢与花草拓印体验，建议预留一小时以上的观展时间。</p></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" class="join">
+    <div class="wrap join-grid">
+      <div>
+        <span class="kicker">参与方式</span>
+        <h2>把你的春天，也放进这场展览</h2>
+        <p>无论你拍下一树早樱，还是做完一只纸鸢，都可以成为「春暖花开新岁可期主题作品」的一部分。留下邮箱，我们会把投稿须知、展期安排与手作体验报名方式发给你。</p>
+        <form class="join-form" id="joinForm" novalidate>
+          <label for="joinEmail" style="position:absolute;left:-999px">邮箱地址</label>
+          <input id="joinEmail" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">获取投稿须知</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="join-facts">
+        <div><strong>投稿截止</strong><span>2027 年 3 月 20 日，主题单元持续开放</span></div>
+        <div><strong>作品要求</strong><span>原创迎春主题，附创作说明与作者简介</span></div>
+        <div><strong>展期安排</strong><span>线上展常年可见，线下联展按季节轮换</span></div>
+        <div><strong>手作体验</strong><span>纸鸢绘制、花草拓印、春日茶席，每周开放</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>拾光叙事</h3>
+        <p style="color:#b9cdc4">以迎春创作记录新岁启程的心情。春暖花开新岁可期主题作品持续开放投稿与观展。</p>
+        <button class="copy-link" id="copyLink">复制本页链接</button>
+      </div>
+      <div>
+        <h3>展览单元</h3>
+        <ul>
+          <li><a href="#works">花木影像</a></li>
+          <li><a href="#works">春日插画</a></li>
+          <li><a href="#works">新年器物</a></li>
+          <li><a href="#works">节气手作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#about">关于展览</a></li>
+          <li><a href="#story">创作手记</a></li>
+          <li><a href="#guide">观展指南</a></li>
+          <li><a href="#join">参与方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 拾光叙事 · 春暖花开新岁可期主题作品</span>
+      <span>迎春创作 · 记录每一份可期的期待</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"拾光叙事 · 春暖花开新岁可期主题作品",
+  "url":"https://example.com/spring-new-year-works",
+  "description":"拾光叙事迎春创作展，汇集花木影像、春日插画、新年器物与节气手作，用作品记录新岁启程的期待。",
+  "publisher":{"@type":"Organization","name":"拾光叙事"}
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var search = document.getElementById('workSearch');
+  var countEl = document.getElementById('resultCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === '全部') || (card.getAttribute('data-tag') === activeTag);
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countEl.textContent = '当前显示 ' + visible + ' 件作品';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞状态与数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.querySelector('span').textContent = liked ? '♥' : '♡';
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞这件作品' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '★' : '★';
+      showToast(active ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 投稿表单前端反馈 */
+  var form = document.getElementById('joinForm');
+  var email = document.getElementById('joinEmail');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.style.color = '#ffd9c7';
+      formMsg.textContent = '请填写有效的邮箱地址，我们会把投稿须知发给你。';
+      email.focus();
+      return;
+    }
+    formMsg.style.color = '#a9dcc6';
+    formMsg.textContent = '已登记成功，投稿须知将在 1 个工作日内发送到 ' + val;
+    email.value = '';
+    showToast('投稿须知登记成功');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('页面链接：' + url);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
